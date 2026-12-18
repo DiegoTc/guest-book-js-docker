@@ -1,4 +1,4 @@
-FROM node:20.3.0-slim
+FROM node:26.15.1-slim
 WORKDIR /app
 COPY . /app
 RUN npm install
